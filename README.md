@@ -27,8 +27,7 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-Download the ULB Credit Card Fraud Detection dataset from Kaggle and place `creditcard.csv` in `data/`. The large dataset and archive are excluded from Git; do not commit them.
-
+Download the [ULB Credit Card Fraud Detection dataset](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud) from Kaggle and place `creditcard.csv` in `data/`.
 ## Run the notebooks
 
 Start Jupyter from the `notebooks/` directory so the notebooks' relative
